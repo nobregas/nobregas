@@ -1,19 +1,22 @@
-# Olá, me chamo Gabriel Nóbrega 👋
+# Hi, I'm Gabriel Nóbrega 👋
 
-**Desenvolvedor Full Stack** · TypeScript · Backend · Cloud & IA — Campina Grande, PB 🇧🇷
+🇧🇷 [Leia em português](README.pt-BR.md)
 
-Construo aplicações web e mobile em produção, cuidando de tudo de ponta a ponta: frontend, backend, banco de dados, infraestrutura e deploy. Tenho experiência com otimização de PostgreSQL, pipelines de processamento de documentos com IA e integrações de APIs.
+**Full Stack Developer** · TypeScript · Backend · Cloud & AI — Campina Grande, Brazil 🇧🇷
 
-## 💼 Experiência
-- **Full Stack Developer @ MedMind** _(set/2026 – atual)_ — único dev da plataforma. Reduzi tempos de resposta da API de 30+ s para milissegundos (queries, índices e paginação no PostgreSQL) e otimizei um pipeline de IA de 5+ min para ~1 min, com busca semântica usando embeddings, vector search e reranking.
-- **Full Stack Developer @ Veron** _(out/2025 – atual)_ — marketplace de veículos com Angular, Ionic e Capacitor. Processamento e compressão de imagens no app (−63% no tamanho das mídias) e testes E2E com Playwright.
-- **Software Developer @ LTI Unifacisa** _(jun/2024 – out/2024)_ — APIs REST com Java 17 / Spring Boot e features em Angular.
+I build production web and mobile applications with end-to-end ownership: frontend, backend, databases, infrastructure and deployment. Experienced in PostgreSQL performance optimization, AI document-processing pipelines and API integrations.
 
-## 🚀 Projetos
-- 🌐 **[tracoselado.com.br](https://tracoselado.com.br)** — site desenvolvido por mim, do design ao deploy.
-- 🔍 **[Log Fingerprinter](https://github.com/nobregas/log-fingerprinter)** — normalizador de logs com lexer DFA (JFlex) que agrupa mensagens que só diferem em metadados. 15,1 µs/linha vs 34,3 µs com regex do Java (2,26× mais rápido no cenário testado).
+## 💼 Experience
+- **Full Stack Developer @ MedMind** _(Sep 2026 – present)_ — sole developer of the platform. Cut API response times from 30+ s to milliseconds (PostgreSQL query refactoring, indexes and pagination) and sped up an AI source-processing pipeline from 5+ min to ~1 min, with semantic retrieval using embeddings, vector search and reranking.
+- **Full Stack Developer @ Veron** _(Oct 2025 – present)_ — vehicle marketplace built with Angular, Ionic and Capacitor. In-app image processing and compression (−63% media payload) and E2E tests with Playwright.
+- **Software Developer @ LTI Unifacisa** _(Jun 2024 – Oct 2024)_ — Java 17 / Spring Boot REST APIs and Angular features.
 
-## 🛠 Tecnologias
+## 🚀 Projects
+- 🌐 **[tracoselado.com.br](https://tracoselado.com.br)** — website I built, from design to deployment.
+- 🧪 **TrazzoLab** _(in progress)_
+- 🔍 **[Log Fingerprinter](https://github.com/nobregas/log-fingerprinter)** — log-normalization service with a DFA lexer (JFlex) that groups messages differing only in metadata. 15.1 µs/line vs 34.3 µs with Java regex (2.26× faster in the tested workload).
+
+## 🛠 Tech Stack
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
@@ -30,11 +33,11 @@ Construo aplicações web e mobile em produção, cuidando de tudo de ponta a po
 ![Amazon S3](https://img.shields.io/badge/Amazon_S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
 
-## 🎓 Formação
-- 📚 Bacharelado em Sistemas de Informação — [Unifacisa](https://www.unifacisa.edu.br/home) · CRA 9,07 · previsão out/2027
-- Engenharia da Computação — IFPB (2 semestres, 2023)
-- 🗣 Português (nativo) · Inglês (avançado)
+## 🎓 Education
+- 📚 B.Sc. Information Systems — [Unifacisa](https://www.unifacisa.edu.br/home) · GPA 9.07/10 · expected Oct 2027
+- Computer Engineering — IFPB (2 semesters, 2023)
+- 🗣 Portuguese (native) · English (advanced)
 
-## 📫 Fale comigo
+## 📫 Contact
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-n%C3%B3brega-b0916a289/)
 [![Email](https://img.shields.io/badge/gabrielnobregasantos2@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gabrielnobregasantos2@gmail.com)
