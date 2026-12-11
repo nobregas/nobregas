@@ -8,7 +8,7 @@ I build production web and mobile applications with end-to-end ownership: fronte
 
 ## 💼 Experience
 - **Full Stack Developer @ MedMind** _(Sep 2026 – present)_ — sole developer of the platform. Cut API response times from 30+ s to milliseconds (PostgreSQL query refactoring, indexes and pagination) and sped up an AI source-processing pipeline from 5+ min to ~1 min, with semantic retrieval using embeddings, vector search and reranking.
-- **Full Stack Developer @ Veron** _(Oct 2025 – present)_ — vehicle marketplace built with Angular, Ionic and Capacitor. In-app image processing and compression (−63% media payload) and E2E tests with Playwright.
+- **Full Stack Developer @ Veron** _(Oct 2025 – present)_ — marketplace built with Angular, Ionic and Capacitor. In-app image processing and compression (−63% media payload) and E2E tests with Playwright.
 - **Software Developer @ LTI Unifacisa** _(Jun 2024 – Oct 2024)_ — Java 17 / Spring Boot REST APIs and Angular features.
 
 ## 🚀 Projects
